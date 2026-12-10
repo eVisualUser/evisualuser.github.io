@@ -63,6 +63,10 @@
     "fr": "Permis A (moto)",
     "en": "Motorcycle license"
   },
+  "resume": {
+    "fr": "CV en ligne",
+    "en": "Online Resume"
+  },
   "summary_prefix": {
     "fr": "Développeur basé en <span class=\"important\">France</span>, spécialisé dans la conception de logiciels et de systèmes interactifs.",
     "en": "Developer based in <span class=\"important\">France</span>, focused on software and interactive systems development."

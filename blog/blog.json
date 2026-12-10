@@ -1,0 +1,14 @@
+{
+  "DOS": {
+    "name": "Dynamic Object System",
+    "short": "Entity system derived from ECS concepts.",
+    "content": "dos.html",
+    "new": false
+  },
+  "SLANG": {
+    "name": "Why using Slang instead of GLSL or HLSL",
+    "short": "Explains why I now use Slang when I can, instead of using GLSL or HLSL",
+    "content": "slang.html",
+    "new": true
+  }
+}
